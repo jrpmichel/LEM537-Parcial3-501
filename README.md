@@ -1,2 +1,6 @@
-# LEM537-Parcial3-501
-LEM537 — Tercera Evaluación Parcial (v1.0)
+# LEM537 — Tercera Evaluación Parcial
+
+Examen en línea de **Diseño de Elementos de Maquinas 1**. Se abre `index.html` desde GitHub Pages, se resuelve
+y se descarga un PDF que se entrega en Microsoft Teams.
+
+Sitio generado por Sinodal. No contiene la clave ni las soluciones.
